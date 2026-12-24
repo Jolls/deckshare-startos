@@ -27,9 +27,9 @@ export const manifest = setupManifest({
       source: { dockerBuild: { workdir: null, dockerfile: null } },
       arch: ['x86_64', 'aarch64'],
     },
-    // Confirmed on Docker Hub 2026-08-17: postgres:18.6 ships amd64 and arm64.
+    // Confirmed on Docker Hub 2026-12-23: postgres:19.0 ships amd64 and arm64.
     postgres: {
-      source: { dockerTag: 'postgres:18.6' },
+      source: { dockerTag: 'postgres:19.0' },
       arch: ['x86_64', 'aarch64'],
     },
   },
