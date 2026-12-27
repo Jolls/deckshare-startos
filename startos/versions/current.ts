@@ -1,13 +1,14 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.3.45:0',
+  version: '0.3.45:1',
   releaseNotes: {
     en_US: `Update to DeckShare v0.3.45.
 
 - Undo the last grade, a daily study streak, an upcoming reviews chart, and note search across decks.
 - Export all decks in one file, now with images and audio.
 - Switch between accounts in one browser, and lock it when you step away.
+- Requires StartOS 0.4.3 or later.
 
 **Suspending and burying cards is gone.** Suspended and buried cards become active again, and this can only be undone by restoring a backup. Back up before updating.
 
@@ -19,6 +20,7 @@ export const current = VersionInfo.of({
 - Deshacer la última calificación, racha diaria de estudio, gráfico de próximos repasos y búsqueda de notas en todos los mazos.
 - Exportación de todos los mazos en un solo archivo, ahora con imágenes y audio.
 - Cambio entre cuentas en un mismo navegador, con bloqueo al ausentarse.
+- Requiere StartOS 0.4.3 o posterior.
 
 **Ya no se pueden suspender ni enterrar tarjetas.** Las tarjetas suspendidas o enterradas vuelven a estar activas, y esto solo se puede deshacer restaurando una copia de seguridad. Haga una copia de seguridad antes de actualizar.
 
@@ -30,6 +32,7 @@ export const current = VersionInfo.of({
 - Letzte Bewertung rückgängig machen, tägliche Lernserie, Diagramm anstehender Wiederholungen und Notizsuche über alle Stapel.
 - Export aller Stapel in einer Datei, jetzt mit Bildern und Audio.
 - Wechsel zwischen Konten in einem Browser, mit Sperre bei Abwesenheit.
+- Erfordert StartOS 0.4.3 oder neuer.
 
 **Karten können nicht mehr ausgesetzt oder zurückgestellt werden.** Ausgesetzte und zurückgestellte Karten werden wieder aktiv; das lässt sich nur durch Wiederherstellen einer Sicherung rückgängig machen. Erstellen Sie vor dem Update eine Sicherung.
 
@@ -41,6 +44,7 @@ export const current = VersionInfo.of({
 - Cofanie ostatniej oceny, dzienna seria nauki, wykres nadchodzących powtórek i wyszukiwanie notatek we wszystkich taliach.
 - Eksport wszystkich talii w jednym pliku, teraz z obrazami i dźwiękiem.
 - Przełączanie kont w jednej przeglądarce oraz jej blokowanie.
+- Wymaga StartOS 0.4.3 lub nowszego.
 
 **Nie można już zawieszać ani odkładać kart.** Zawieszone i odłożone karty znów stają się aktywne, a cofnąć to można tylko przez przywrócenie kopii zapasowej. Przed aktualizacją wykonaj kopię zapasową.
 
@@ -52,6 +56,7 @@ export const current = VersionInfo.of({
 - Annulation de la dernière note, série d’étude quotidienne, graphique des révisions à venir et recherche de notes dans tous les paquets.
 - Export de tous les paquets en un seul fichier, désormais avec les images et le son.
 - Changement de compte dans un même navigateur, avec verrouillage en cas d’absence.
+- Nécessite StartOS 0.4.3 ou une version ultérieure.
 
 **Il n’est plus possible de suspendre ni d’enfouir des cartes.** Les cartes suspendues ou enfouies redeviennent actives, et seule la restauration d’une sauvegarde permet de revenir en arrière. Faites une sauvegarde avant la mise à jour.
 
