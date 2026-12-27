@@ -13,9 +13,9 @@ the test box, at the time still under the `enshu` package id). Remaining items:
 - [ ] **Backup/restore sanity check.** Not yet exercised — `sdk.Backups.ofVolumes('main')` is
       wired up (see README § Backups and Restore) but taking a real backup and restoring it
       needs StartOS's backup-target flow, which is a GUI action.
-- [ ] **Open registration.** DeckShare has no built-in signup gate (confirmed: no such env var
-      in `cmd/deckshare/main.go`). If that matters to you, flag it prominently before
-      publishing — currently just noted under README § Limitations and Differences.
+- [ ] **Open registration.** Upstream has a `SIGNUP_MODE` env var (`open` or `closed`), but this
+      package does not set or expose it — currently just noted under README § Limitations and
+      Differences. Consider an action to toggle it.
 - [x] Re-pinned upstream from the untagged rename commit to the tagged `v0.3.8` release.
       Re-verify `docker-tag`/submodule pins again closer to publish time (Postgres image,
       upstream DeckShare release) per `UPDATING.md`.

@@ -10,9 +10,9 @@
 > `instructions.md` for links.
 
 [DeckShare](https://github.com/Jolls/deckshare) is a self-hostable, multiuser, Anki-compatible
-spaced-repetition server. Upstream ships no prebuilt image and no built-in migration
-runner or admin bootstrap — this package builds the binary from source, adds a
-PostgreSQL sidecar, and runs schema migrations automatically on every start.
+spaced-repetition server. Upstream has no admin bootstrap. This package builds the binary
+from source, adds a PostgreSQL sidecar, and runs schema migrations automatically on every
+start.
 
 ---
 
@@ -139,8 +139,8 @@ from the backup.
 
 1. No admin-password or superuser bootstrap: every account, including the first, is created
    through DeckShare's own signup screen. If you intend to gate signups, do so at the network
-   level (e.g. disable public interfaces) — DeckShare has no built-in registration toggle as of
-   this packaging.
+   level (e.g. disable public interfaces). Upstream's `SIGNUP_MODE` setting, which can close
+   signups, is not set or exposed by this package, so signups are always open.
 2. PostgreSQL is not reachable from outside the package — there is no interface for it, and
    no action exposes its credentials. This differs from services (e.g. Arx) that expose their
    database for an external client to connect to.
